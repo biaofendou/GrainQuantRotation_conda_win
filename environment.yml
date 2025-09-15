@@ -1,0 +1,12 @@
+name: grain_quant_env
+channels:
+  - pytorch
+  - defaults
+dependencies:
+  - python=3.9
+  - pip
+  - pip:
+    - pandas
+    - numpy
+    - torch
+    - openpyxl
