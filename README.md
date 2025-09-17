@@ -1,3 +1,15 @@
-# GrainQuantRotation Full Prototype
-Run: set up conda env from environment.yml, activate, then run examples\run_example.bat
-Results saved into results/ folder including forecast.csv and schedule files.
+# GrainQuantRotation + TimesFM Patch
+
+This project extends **GrainQuantRotation** with **TimesFM integration** for grain price forecasting.
+
+## Usage
+
+```bash
+pip install -r requirements.txt
+
+# Run baseline
+python main.py --data data/price.csv
+
+# Run TimesFM
+python main.py --data data/price.csv --use-timesfm
+```
